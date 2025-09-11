@@ -11,5 +11,5 @@ Bài tập này giúp làm quen với **Docker** thông qua việc triển chạ
 
 ## Kiểm tra:
 Khi chạy thành công truy cập vào localhost sẽ hiển thị như sau:
-![OpenSearch Dashboard 1](.\img-readme\ops1.png)
-![OpenSearch Dashboard 2](.\img-readme\ops2.png)
+![OpenSearch Dashboard 1](./img-readme/ops1.png)
+![OpenSearch Dashboard 2](./img-readme/ops2.png)
